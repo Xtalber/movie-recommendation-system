@@ -1,0 +1,21 @@
+{
+  "eda": {
+    "n_ratings": 100836,
+    "n_users": 610,
+    "n_movies": 9742,
+    "mean_rating": 3.5016
+  },
+  "evaluation": {
+    "best_model": "TruncatedSVD(k=20)",
+    "models": {
+      "UserMeanBaseline": {
+        "rmse": 0.9497,
+        "mae": 0.7386
+      },
+      "TruncatedSVD(k=20)": {
+        "rmse": 0.9229,
+        "mae": 0.7117
+      }
+    }
+  }
+}
